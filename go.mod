@@ -3,7 +3,7 @@ module github.com/cyrildever/base62
 go 1.27.2
 
 require (
-	github.com/cyrildever/go-utls v1.10.13
+	github.com/cyrildever/go-utls v1.10.14
 	gotest.tools v2.2.0+incompatible
 )
 
@@ -17,8 +17,8 @@ require (
 	github.com/vmihailenco/msgpack/v5 v5.4.1 // indirect
 	github.com/vmihailenco/tagparser/v2 v2.0.0 // indirect
 	go.mongodb.org/mongo-driver v1.17.10 // indirect
-	golang.org/x/net v0.61.0 // indirect
-	golang.org/x/sys v0.49.0 // indirect
-	golang.org/x/text v0.43.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
